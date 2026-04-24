@@ -1,0 +1,16 @@
+{
+  "name": "zbud",
+  "version": "0.1.0",
+  "description": "A React budget app backed by an append-only JSONL ledger, with a compile step that folds all entries into current state.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo build",
+    "test": "node --test",
+    "lint": "echo lint",
+    "fmt": "echo fmt",
+    "fmt:check": "echo fmt-check"
+  },
+  "author": "Niclas Lindstedt <nicl@slindstedt.se>"
+}
